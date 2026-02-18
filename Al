@@ -1,0 +1,61 @@
+maltes-manor-realty/
+│
+├── client/                      # Next.js Frontend
+│   ├── package.json
+│   ├── next.config.js
+│   ├── tailwind.config.js
+│   ├── postcss.config.js
+│   ├── pages/
+│   │   ├── _app.jsx
+│   │   ├── index.jsx
+│   │   ├── listings.jsx
+│   │   ├── property-management.jsx
+│   │   ├── about.jsx
+│   │   ├── contact.jsx
+│   │   ├── blog.jsx
+│   │   └── admin.jsx
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── WelcomeVideo.jsx
+│   │   ├── FeaturedListings.jsx
+│   │   ├── ServiceAreaMap.jsx
+│   │   ├── ChatWidget.jsx
+│   │   ├── Footer.jsx
+│   │   └── PropertyManagementForm.jsx
+│   ├── styles/
+│   │   └── globals.css
+│   └── public/
+│       ├── logo.png
+│       ├── fairhousing.png
+│       ├── hero.jpg
+│       └── videos/welcome.mp4
+│
+├── server/                      # Node + Express Backend
+│   ├── package.json
+│   ├── server.js
+│   ├── routes/
+│   │   ├── listings.js
+│   │   ├── contact.js
+│   │   ├── subscribe.js
+│   │   ├── property-management.js
+│   │   └── auth.js
+│   ├── models/
+│   │   ├── Listing.js
+│   │   ├── Lead.js
+│   │   ├── Subscriber.js
+│   │   └── User.js
+│   └── utils/
+│       ├── mailer.js
+│       ├── featuredListings.js
+│       └── auth.js
+│
+├── blog/                        # WordPress Connector
+│   ├── wordpress.js
+│   └── README.md
+│
+├── .env_template
+├── README.md
+└── docs/
+    ├── Setup-Guide.md
+    └── Quick-Start-Video-Script.md
